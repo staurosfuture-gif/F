@@ -1,0 +1,5 @@
+const F=require('./film.js'); const {createCanvas}=require('@napi-rs/canvas'); const {spawn}=require('child_process'); const fs=require('fs');
+const k=process.argv[2]; const f0=Math.round(F.start[k]*30), f1=Math.round(F.endOf(k)*30); const tmp=`scenes/${k}.part.mp4`, out=`scenes/${k}.mp4`;
+const ff=spawn('ffmpeg',['-y','-v','error','-f','rawvideo','-pix_fmt','rgba','-s','1920x1080','-r','30','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','veryfast','-crf','20','-g','300','-bf','2','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv','-video_track_timescale','15360',tmp],{stdio:['pipe','inherit','inherit']});
+const cv=createCanvas(1920,1080), c=cv.getContext('2d'); const t0=Date.now();
+(async()=>{ for(let n=f0;n<f1;n++){ F.frame(c,n/30); const b=Buffer.from(cv.data()); if(!ff.stdin.write(b)) await new Promise(r=>ff.stdin.once('drain',r)); } ff.stdin.end(); ff.on('close',code=>{ if(code===0){fs.renameSync(tmp,out); console.log(k,f1-f0,'frames',((Date.now()-t0)/1000).toFixed(1)+'s');} else {console.log('FAIL',k,code); process.exit(1);} }); })();

@@ -1,0 +1,64 @@
+[
+ {
+  "name": "costco-1",
+  "video": "../video/out/costco-hot-dog-video.mp4",
+  "timeline": "../video/audio/timeline.json",
+  "segments": [
+   [
+    25,
+    28
+   ]
+  ],
+  "trim": {
+   "25": 2.05
+  },
+  "font": "ArchivoHead",
+  "headline": "DON’T TOUCH|THE HOT DOG"
+ },
+ {
+  "name": "costco-2",
+  "video": "../video/out/costco-hot-dog-video.mp4",
+  "timeline": "../video/audio/timeline.json",
+  "segments": [
+   [
+    4,
+    7
+   ],
+   [
+    12,
+    14
+   ]
+  ],
+  "font": "ArchivoHead",
+  "headline": "WHERE $100 GOES|AT COSTCO",
+  "bg": "#1F3F73"
+ },
+ {
+  "name": "ferrari-1",
+  "video": "../video2/out/ferrari-says-no-video.mp4",
+  "timeline": "../video2/audio/timeline.json",
+  "segments": [
+   [
+    9,
+    12
+   ]
+  ],
+  "font": "ArchivoHead",
+  "headline": "€3.6 MILLION?|SORRY, NO",
+  "bg": "#7E1B22"
+ },
+ {
+  "name": "ferrari-2",
+  "video": "../video2/out/ferrari-says-no-video.mp4",
+  "timeline": "../video2/audio/timeline.json",
+  "segments": [
+   [
+    3,
+    6
+   ]
+  ],
+  "font": "ArchivoHead",
+  "headline": "1 FERRARI|= HOW MANY CARS?",
+  "bg": "#4A2A57"
+ }
+]
