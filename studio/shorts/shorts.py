@@ -3,7 +3,7 @@ import json, sys, subprocess, re, os
 def ts(t): t=max(0,t); return f"{int(t//3600)}:{int(t%3600//60):02d}:{t%60:05.2f}"
 for s in json.load(open(sys.argv[1])):
     T=json.load(open(s['timeline']))['paras']; name=s['name']; segs=[]
-    for a,b in s['segments']: segs.append((max(0,T[a]['start']-.12+s.get('trim',{}).get(str(a),0)), T[b]['start']+T[b]['dur']+min(.22,T[b]['pause']), a, b))
+    for a,b in s['segments']: segs.append((max(0,T[a]['start']-.12+s.get('trim',{}).get(str(a),0)), T[b]['start']+T[b]['dur']+min(s.get('hold',.22),T[b]['pause']), a, b))
     off=0; cues=[]
     for t0,t1,a,b in segs:
         for p in T[a:b+1]:

@@ -35,7 +35,7 @@ One question a stranger would click on, one surprising mechanism, one honest twi
 - thumb.js: 1280x720 PNG under 2 MB, at most 4 big words, one object, readable at 160 px wide, and it does not repeat the title.
 
 ## 6. Shorts (shorts/shorts.py)
-Write a config like shorts/cfg.json: two parts of the film that work alone, 25 to 55 s, starting with a hook and ending on a payoff. Segments are paragraph index ranges in timeline.json. `python3 shorts.py cfg.json`. Look at 4 frames of each.
+Optional per Short: `hold` (seconds kept after the last word; lower it when the last frame shows the next scene) and `trim`. Write a config like shorts/cfg.json: two parts of the film that work alone, 25 to 55 s, starting with a hook and ending on a payoff. Segments are paragraph index ranges in timeline.json. `python3 shorts.py cfg.json`. Look at 4 frames of each.
 
 ## 7. Check before anything is scheduled
 - Full decode without errors, length equals the timeline, -16 to -14 LUFS, peak under -1 dB, no silent stretch over 2.5 s.

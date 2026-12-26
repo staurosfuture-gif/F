@@ -1,7 +1,7 @@
 # Videos made. Never repeat a company as the main subject.
 | no. | video | shorts | public on (Athens) |
 |---|---|---|---|
-| 01 | Your Christmas Gift Card Is a Loan (Starbucks, gift cards) | none | 2026-12-26 |
+| 01 | Your Christmas Gift Card Is a Loan (Starbucks, gift cards) | 2 (Dec 27, Dec 29) | 2026-12-26 |
 | 02 | Who Really Pays for Costco's $1.50 Hot Dog? | 2 | 2027-01-02 |
 | 03 | Why Ferrari Says No | 2 | 2027-01-09 |
 
