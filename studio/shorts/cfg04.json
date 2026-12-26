@@ -1,0 +1,4 @@
+[
+ {"name": "miles-1", "video": "../video04/out/clean.mp4", "timeline": "../video04/audio/timeline.json", "segments": [[5, 8]], "trim": {"5": 0.28}, "font": "ArchivoHead", "headline": "THIS MILE WAS BORN|IN A SUPERMARKET", "bg": "#4E2C72"},
+ {"name": "miles-2", "video": "../video04/out/clean.mp4", "timeline": "../video04/audio/timeline.json", "segments": [[15, 18]], "font": "ArchivoHead", "headline": "THE MILES OUTWEIGHED|THE AIRLINE", "bg": "#0B595D"}
+]

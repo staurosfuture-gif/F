@@ -1,0 +1,2 @@
+// node full.js out.jpg t1 t2 : two frames at full size under each other
+const F=require('./film.js'); const {createCanvas}=require('@napi-rs/canvas'); const fs=require('fs'); const ts=process.argv.slice(3).map(Number); const cv=createCanvas(1920,1080*ts.length),c=cv.getContext('2d'); const f=createCanvas(1920,1080),g=f.getContext('2d'); ts.forEach((t,i)=>{g.clearRect(0,0,1920,1080); F.frame(g,t); c.drawImage(f,0,1080*i);}); fs.writeFileSync(process.argv[2],cv.encodeSync('jpeg',88));

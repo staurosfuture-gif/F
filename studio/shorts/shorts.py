@@ -18,6 +18,7 @@ for s in json.load(open(sys.argv[1])):
                 g.append(w)
                 if len(' '.join(x[0] for x in g))>=17 or w[0][-1] in '.,?!:' or i==len(out)-1: cues.append((g,off-t0)); g=[]
         off+=t1-t0
+    if cues: g0=cues[0][0]; g0[0]=(g0[0][0][:1].upper()+g0[0][0][1:],)+tuple(g0[0][1:])   # a trimmed first sentence still starts with a capital
     end=off; tail=1.7; total=end+tail; ev=[]
     for j,(g,d) in enumerate(cues):
         nxt=cues[j+1][0][0][1]+cues[j+1][1] if j+1<len(cues) else end
